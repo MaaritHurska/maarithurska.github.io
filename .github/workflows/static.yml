@@ -1,7 +1,7 @@
-# Builds the portfolio from the Lovable project (MaaritHurska/screenshot-perfect)
+# Builds the portfolio from the Lovable project (MaaritHurska/portfolio)
 # and deploys it to GitHub Pages at https://maarithurska.github.io/
 #
-# The site's code lives in screenshot-perfect so Lovable keeps syncing to it.
+# The site's code lives in MaaritHurska/portfolio so Lovable keeps syncing to it.
 # This repository only keeps the address and runs the deploy.
 name: Deploy portfolio to Pages
 
@@ -34,9 +34,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Lovable project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
-          repository: MaaritHurska/screenshot-perfect
+          repository: MaaritHurska/portfolio
           ref: main
 
       - name: Setup Bun
