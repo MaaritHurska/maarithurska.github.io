@@ -1,3 +1,15 @@
+# maarithurska.github.io
+
+🚀 **Live site:** https://maarithurska.github.io/
+
+The current portfolio is built with Lovable (React + TanStack Start + Vite). Its source code lives in [MaaritHurska/portfolio](https://github.com/MaaritHurska/portfolio).
+
+This repository keeps the GitHub Pages address. The workflow in `.github/workflows/static.yml` checks out the portfolio repository, runs its tests, builds a static version (`GITHUB_PAGES=true bun run build`) and deploys `dist/client` to Pages. It runs on every push here, once a day, and manually from the Actions tab (**Deploy portfolio to Pages → Run workflow**). Pages source must be set to **GitHub Actions**.
+
+The `index.html` and `kuvat/` files below are the first version of the site, kept for history; they are no longer deployed.
+
+---
+
 This is my first webside 
 
 Welcome to the README file of my GitHub repository! This repository contains my personal website, built using HTML, CSS, and W3Schools tutorials.
